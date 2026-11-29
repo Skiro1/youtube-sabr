@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Output
+downloads/
+out/
+*.mp4
+*.m4a
+*.webm
+*.part
+*.ytdl
+*.temp
+
+# Cookies / secrets
+cookies.txt
+*_cookies.txt
+
+# Deno / cache
+.deno/
+node_modules/
