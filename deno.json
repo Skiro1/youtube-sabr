@@ -1,0 +1,6 @@
+{
+  "tasks": {
+    "sabr": "deno run -A --node-modules-dir=none sabr_downloader.mjs",
+    "cache": "deno cache --node-modules-dir=none sabr_downloader.mjs"
+  }
+}
